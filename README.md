@@ -1,0 +1,54 @@
+# 🚀 DSA Journey — Striver's A2Z Sheet (Java)
+
+![Language](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=openjdk&logoColor=white)
+![Sheet](https://img.shields.io/badge/Sheet-Striver's%20A2Z%20DSA-red?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Active%20Daily%20Log-brightgreen?style=for-the-badge)
+
+Documenting my daily Data Structures & Algorithms practice in **Java** while working through **Striver's A2Z DSA Sheet**.  
+Goal: Stay consistent, write clean code, and truly understand every pattern and optimization.
+
+---
+
+## 📊 Progress Overview
+
+| Step | Topic | Status |
+| :--- | :--- | :---: |
+| **Step 1** | Learn the Basics (Patterns, Math, Recursion, Hashing) | 🟡 In Progress |
+| **Step 2** | Learn Important Sorting Techniques | ⚪ Not Started |
+| **Step 3** | Solve Problems on Arrays (Easy → Hard) | ⚪ Not Started |
+| **Step 4** | Binary Search (1D, 2D, Search Space) | ⚪ Not Started |
+| **Step 5** | Strings (Basic & Medium) | ⚪ Not Started |
+| **Step 6** | Learn LinkedList (Single, Double, Medium, Hard) | ⚪ Not Started |
+| **Step 7** | Recursion (PatternWise) | ⚪ Not Started |
+| **Step 8** | Bit Manipulation | ⚪ Not Started |
+| **Step 9** | Stack & Queues | ⚪ Not Started |
+| **Step 10** | Sliding Window & Two Pointer | ⚪ Not Started |
+| **Step 11** | Heaps | ⚪ Not Started |
+| **Step 12** | Greedy Algorithms | ⚪ Not Started |
+| **Step 13** | Binary Trees | ⚪ Not Started |
+| **Step 14** | Binary Search Trees | ⚪ Not Started |
+| **Step 15** | Graphs | ⚪ Not Started |
+| **Step 16** | Dynamic Programming | ⚪ Not Started |
+| **Step 17** | Tries | ⚪ Not Started |
+| **Step 18** | Strings (Hard) | ⚪ Not Started |
+
+---
+
+## 📅 Daily Log
+
+| Day | Date | Topic | Problems Solved | Folder / Files |
+| :---: | :---: | :--- | :--- | :--- |
+| **01** | Dec 18, 2026 | Patterns | Rectangular Star Pattern (`pattern1`) | `patterns/pattern1.java` |
+| **02** | — | — | — | — |
+
+> 💡 **How to keep this updated:** Add a new row for each day you solve problems and update the status badges in the Progress Overview above.
+
+---
+
+## 📁 Repository Structure
+
+```text
+dsa27/
+├── patterns/
+│   └── pattern1.java
+└── README.md
