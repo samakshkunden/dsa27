@@ -1,7 +1,7 @@
 # 🚀 DSA Journey — Striver's A2Z Sheet (Java)
 
 ![Language](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=openjdk&logoColor=white)
-![Sheet](https://img.shields.io/badge/Sheet-Striver's%20A2Z%20DSA-red?style=for-the-badge)
+![Sheet](https://img.shields.io/badge/Sheet-Striver's%20A2Z%20DSA-blue?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Active%20Daily%20Log-brightgreen?style=for-the-badge)
 
 Documenting my daily Data Structures & Algorithms practice in **Java** while working through **Striver's A2Z DSA Sheet**.  
@@ -12,7 +12,7 @@ Goal: Stay consistent, write clean code, and truly understand every pattern and 
 ## 📊 Progress Overview
 
 | Step | Topic | Status |
-| :--- | :--- | :---: |
+| :--- | :--- | :--- |
 | **Step 1** | Learn the Basics (Patterns, Math, Recursion, Hashing) | 🟡 In Progress |
 | **Step 2** | Learn Important Sorting Techniques | ⚪ Not Started |
 | **Step 3** | Solve Problems on Arrays (Easy → Hard) | ⚪ Not Started |
@@ -37,8 +37,8 @@ Goal: Stay consistent, write clean code, and truly understand every pattern and 
 ## 📅 Daily Log
 
 | Day | Date | Topic | Problems Solved | Folder / Files |
-| :---: | :---: | :--- | :--- | :--- |
-| **01** | Dec 18, 2026 | Patterns | Rectangular Star Pattern (`pattern1`) | `patterns/pattern1.java` |
+| :--- | :--- | :--- | :--- | :--- |
+| **01** | Dec 18, 2026 | Patterns | Pattern 1 – Pattern 9 (`pattern1` – `pattern9`) | `patterns/` |
 | **02** | — | — | — | — |
 
 > 💡 **How to keep this updated:** Add a new row for each day you solve problems and update the status badges in the Progress Overview above.
@@ -50,5 +50,13 @@ Goal: Stay consistent, write clean code, and truly understand every pattern and 
 ```text
 dsa27/
 ├── patterns/
-│   └── pattern1.java
+│   ├── pattern1.java
+│   ├── pattern2.java
+│   ├── pattern3.java
+│   ├── pattern4.java
+│   ├── pattern5.java
+│   ├── pattern6.java
+│   ├── pattern7.java
+│   ├── pattern8.java
+│   └── pattern9.java
 └── README.md
