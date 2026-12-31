@@ -1,40 +1,36 @@
 public class pattern9 {
-    public void pattern9(int n)
-    {
-        for(int j = 1;j<=n;j++)
-        {
-            //space
-            for(int i =1;i<=n-j;i++)
-            {
+    public void pattern9(int n) {
+        // Upper pyramid
+        for (int j = 1; j <= n; j++) {
+            for (int i = 1; i <= n - j; i++) {
                 System.out.print(" ");
             }
-            //star
-            for(int i =1;i<=2*j-1;i++)
-            {
+            for (int i = 1; i <= 2 * j - 1; i++) {
                 System.out.print("*");
             }
-            //space
-            for(int i =1;i<=n-j;i++)
-            {
+            for (int i = 1; i <= n - j; i++) {
                 System.out.print(" ");
             }
             System.out.println();
         }
-        for(int i =1;i<j;i++)
-            {
+
+       // Lower inverted pyramid (using j in scope)
+        for (int j = n - 1; j >= 1; j--) {
+            for (int i = 1; i <= n - j; i++) {
                 System.out.print(" ");
             }
-            //star
-            for(int i =0;i<=2*(n-j);i++)
-            {
+            for (int i = 1; i <= 2 * j - 1; i++) {
                 System.out.print("*");
             }
-            //space
-            for(int i =1;i<j;i++)
-            {
+            for (int i = 1; i <= n - j; i++) {
                 System.out.print(" ");
             }
             System.out.println();
         }
+    }
+
+    public static void main(String[] args) {
+        pattern9 a = new pattern9();
+        a.pattern9(5);
     }
 }
