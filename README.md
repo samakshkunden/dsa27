@@ -34,8 +34,8 @@ Documenting my daily Data Structures & Algorithms practice in *Java* while worki
 | Day | Date | Topic | Problems Solved | Folder / Files |
 | :--- | :--- | :--- | :--- | :--- |
 | **01** | Dec 18, 2026 | Patterns | Pattern 1 – Pattern 9 (`pattern1` – `pattern9`) | `patterns/` |
-| **02** | Dec 31, 2026 | Patterns | Pattern 10 – Pattern X (`pattern10` – `pattern13`) | `patterns/` |
-| **03** | — | — | — | — |
+| **02** | Dec 31, 2026 | Patterns | Pattern 10 – Pattern 13 (`pattern10` – `pattern13`) | `patterns/` |
+| **03** | Jan 1, 2027 | Patterns | Pattern 14 – Pattern 17 (`pattern14` – `pattern17`) | `patterns/` |
 
 💡 *How to keep this updated:* Add a new row for each day you solve problems and update the status badges in the Progress Overview above.
 
@@ -53,5 +53,12 @@ dsa27/
 │   ├── pattern7.java
 │   ├── pattern8.java
 │   ├── pattern9.java
-│   └── pattern10.java ...
+│   ├── pattern10.java
+│   ├── pattern11.java
+│   ├── pattern12.java
+│   ├── pattern13.java
+│   ├── pattern14.java
+│   ├── pattern15.java
+│   ├── pattern16.java
+│   └── pattern17.java
 └── README.md
