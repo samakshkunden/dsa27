@@ -34,7 +34,7 @@ Documenting my daily Data Structures & Algorithms practice in *Java* while worki
 | Day | Date | Topic | Problems Solved | Folder / Files |
 | :--- | :--- | :--- | :--- | :--- |
 | **01** | Dec 18, 2026 | Patterns | Pattern 1 – Pattern 9 (`pattern1` – `pattern9`) | `patterns/` |
-| **02** | Dec 31, 2026 | Patterns | Pattern 10 – Pattern X (`pattern10` – `patternX`) | `patterns/` |
+| **02** | Dec 31, 2026 | Patterns | Pattern 10 – Pattern X (`pattern10` – `pattern13`) | `patterns/` |
 | **03** | — | — | — | — |
 
 💡 *How to keep this updated:* Add a new row for each day you solve problems and update the status badges in the Progress Overview above.
