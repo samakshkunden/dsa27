@@ -10,7 +10,7 @@ Documenting my daily Data Structures & Algorithms practice in *Java* while worki
 
 | Step | Topic | Status |
 | :--- | :--- | :--- |
-| Step 1 | Learn the Basics (Patterns, Math, Recursion, Hashing) | 🟡 In Progress |
+| Step 1 | Learn the Basics (Patterns, Math, Recursion, Hashing) | 🟡 In Progress (Patterns ✅) |
 | Step 2 | Learn Important Sorting Techniques | ⚪ Not Started |
 | Step 3 | Solve Problems on Arrays (Easy → Hard) | ⚪ Not Started |
 | Step 4 | Binary Search (1D, 2D, Search Space) | ⚪ Not Started |
@@ -36,6 +36,7 @@ Documenting my daily Data Structures & Algorithms practice in *Java* while worki
 | **01** | Dec 18, 2026 | Patterns | Pattern 1 – Pattern 9 (`pattern1` – `pattern9`) | `patterns/` |
 | **02** | Dec 31, 2026 | Patterns | Pattern 10 – Pattern 13 (`pattern10` – `pattern13`) | `patterns/` |
 | **03** | Jan 1, 2027 | Patterns | Pattern 14 – Pattern 17 (`pattern14` – `pattern17`) | `patterns/` |
+| **04** | Jan 2, 2027 | Patterns | Pattern 18 – Pattern 22 (`pattern18` – `pattern22`) — All 22 done | `patterns/` |
 
 💡 *How to keep this updated:* Add a new row for each day you solve problems and update the status badges in the Progress Overview above.
 
@@ -60,5 +61,10 @@ dsa27/
 │   ├── pattern14.java
 │   ├── pattern15.java
 │   ├── pattern16.java
-│   └── pattern17.java
+│   ├── pattern17.java
+│   ├── pattern18.java
+│   ├── pattern19.java
+│   ├── pattern20.java
+│   ├── pattern21.java
+│   └── pattern22.java
 └── README.md
